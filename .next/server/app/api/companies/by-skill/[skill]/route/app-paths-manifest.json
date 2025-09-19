@@ -1,0 +1,3 @@
+{
+  "/api/companies/by-skill/[skill]/route": "app/api/companies/by-skill/[skill]/route.js"
+}

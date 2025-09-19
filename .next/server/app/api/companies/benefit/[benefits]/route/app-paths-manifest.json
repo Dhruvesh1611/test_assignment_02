@@ -1,0 +1,3 @@
+{
+  "/api/companies/benefit/[benefits]/route": "app/api/companies/benefit/[benefits]/route.js"
+}

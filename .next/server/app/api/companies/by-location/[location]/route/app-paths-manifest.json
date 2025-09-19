@@ -1,0 +1,3 @@
+{
+  "/api/companies/by-location/[location]/route": "app/api/companies/by-location/[location]/route.js"
+}

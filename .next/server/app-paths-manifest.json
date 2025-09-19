@@ -1,0 +1,10 @@
+{
+  "/api/companies/benefit/[benefits]/route": "app/api/companies/benefit/[benefits]/route.js",
+  "/api/companies/by-location/[location]/route": "app/api/companies/by-location/[location]/route.js",
+  "/api/companies/by-skill/[skill]/route": "app/api/companies/by-skill/[skill]/route.js",
+  "/api/companies/count/route": "app/api/companies/count/route.js",
+  "/api/companies/headcount-range/route": "app/api/companies/headcount-range/route.js",
+  "/api/companies/route": "app/api/companies/route.js",
+  "/api/companies/top-paid/route": "app/api/companies/top-paid/route.js",
+  "/page": "app/page.js"
+}

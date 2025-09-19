@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 55, "column": 0}, "map": {"version":3,"sources":["file:///Users/dhruveshshyara/Desktop/vs%20code/test_assignment_02/src/app/api/companies/top-paid/route.js"],"sourcesContent":["\nimport clientPromise from \"../../../../lib/mongodb\";\nimport { NextResponse } from \"next/server\";\n\nexport async function GET(req) {\n  const client = await clientPromise;\n  const db = client.db(\"test\");\n  const companies = db.collection(\"companies\");\n\n  const { searchParams } = new URL(req.url);\n  let limit = parseInt(searchParams.get(\"limit\")) || 5;\n  if (limit > 50) limit = 50;\n\n  const result = await companies\n    .find({})\n    .sort({ \"salaryBand.base\": -1 })\n    .limit(limit)\n    .toArray();\n\n  return NextResponse.json(result);\n}"],"names":[],"mappings":";;;;;;;;;AAEA;;;AAEO,eAAe,IAAI,GAAG;IAC3B,MAAM,SAAS,MAAM;IACrB,MAAM,KAAK,OAAO,EAAE,CAAC;IACrB,MAAM,YAAY,GAAG,UAAU,CAAC;IAEhC,MAAM,EAAE,YAAY,EAAE,GAAG,IAAI,IAAI,IAAI,GAAG;IACxC,IAAI,QAAQ,SAAS,aAAa,GAAG,CAAC,aAAa;IACnD,IAAI,QAAQ,IAAI,QAAQ;IAExB,MAAM,SAAS,MAAM,UAClB,IAAI,CAAC,CAAC,GACN,IAAI,CAAC;QAAE,mBAAmB,CAAC;IAAE,GAC7B,KAAK,CAAC,OACN,OAAO;IAEV,OAAO,6LAAY,CAAC,IAAI,CAAC;AAC3B","debugId":null}}]
+}
